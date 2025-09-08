@@ -1,0 +1,21 @@
+========== BUTTON HOVER EFFECTS ==========
+// Contains the size and position of the button relative to the window (viewport)
+
+// Calculate the position (x, y) of the mouse to the top left edge of the button
+
+// Button center coordinates
+
+// Determines how far the pointer has moved from the center of the button
+// This is used to simulate light direction
+
+// Smooth the values ​​so that mouse movement doesn't cause exaggerated shadows
+// Split (/5) = reduce the intensity of the effect
+// The larger the divider, the softer or more subtle the shadow
+
+// shadowX y shadowY: external shadows
+
+// insetX y insetY: internal shadows
+
+// Apply dynamic shadow
+
+// Reset the default shadow
